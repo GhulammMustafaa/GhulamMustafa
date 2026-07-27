@@ -170,6 +170,7 @@ export default function Home() {
      >
        View Case Study
      </GlassButton>
+     <GlassButton href="https://github.com/GhulammMustafaa/ionStackDigital.git" variant="ghost" size="small">GitHub</GlassButton>
        
     
     </div>
