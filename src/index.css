@@ -761,7 +761,7 @@ footer{ border-top:1px solid var(--line); padding:64px 0 36px; position:relative
   .footer-grid{ grid-template-columns:1fr; gap:32px; }
   .section{ padding:64px 0; }
   .section.tight{ padding:48px 0; }
-  .page-hero{ padding:56px 0 36px; }
+  .page-hero{ padding:40px 0 32px; }
   /* .page-hero{ padding:56px 0 36px; } existing
   .page-hero{ padding-top: 64px; } */
   .cta-block{ padding:40px 26px; }
@@ -797,7 +797,7 @@ footer{ border-top:1px solid var(--line); padding:64px 0 36px; position:relative
   .hero p.lead{ font-size:15.5px; }
   .hero-visual{ aspect-ratio:1/1; max-height:320px; }
   .hero{ padding-top: 88px; }      /* UPDATED: more breathing room below sticky header on phones */
-  .page-hero{ padding-top: 80px; } /* UPDATED: more breathing room below sticky header on phones */
+  .page-hero{ padding-top: 44px; } /* REDUCED: was 80px, tightened gap below sticky header on inner pages */
 
   /* NEW: extra guaranteed gap directly above the eyebrow badge on mobile,
      so the "● EXPERIENCE" / "● HERO" label never touches the header */
