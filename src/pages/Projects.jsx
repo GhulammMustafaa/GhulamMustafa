@@ -4,12 +4,14 @@ import GlassButton from '../components/GlassButton.jsx'
 import ionstackCover from '/ionstack-cover.png'
 import resumeCrafterCover from '/resume-cover.jpeg'
 import CreovateCover from '/Creovate-cover.png'
+import KayanCover from '/Kayan-cover.png'
+import WorldTradeCover from '/World-trade-cover.png'
 
 const projects = [
   {
-    name: 'IonStack Digital',
+    name: 'IonStack Systems',
     cover: ionstackCover,
-    overview: 'Professional agency website built using React, Vite and Tailwind CSS.',
+    overview: 'Corporate techcompany website built using React, Vite and Tailwind CSS.',
     features: [
       'Responsive Design',
       'Reusable Components',
@@ -21,6 +23,37 @@ const projects = [
     tech: ['React', 'Vite', 'Tailwind CSS'],
     live: 'https://github.com/GhulammMustafaa/ionStackDigital.git',
     case: '/ionstack-case',
+  },
+  {
+    name: 'Building Kayan',
+    cover: KayanCover,
+    overview: 'Bilingual architectural design and contracting website built using React and Vite.',
+    features: [
+      'Arabic & English',
+      'RTL & LTR Support',
+      'Interactive Galleries',
+      'Project Detail Pages',
+      'Responsive Design',
+      'Contact Form Integration',
+    ],
+    tech: ['React.js', 'Vite', 'Tailwind CSS'],
+    live: 'https://github.com/GhulammMustafaa/Building-Kayan.git',
+    case: '/Kayan-case',
+  },
+  {
+    name: 'World Trade for Computers',
+    cover: WorldTradeCover,
+    overview: 'Shopify e-commerce store redesign for computer products and technology accessories.',
+    features: [
+      'Custom Shopify Theme',
+      'Product Catalog Management',
+      'Deals & Best Sellers',
+      'Advanced Navigation',
+      'Responsive Design',
+      'Custom Liquid Components',
+    ],
+    tech: ['Shopify', 'Liquid', 'CSS', 'JavaScript'],
+    case: '/WorldTrade-case',
   },
   {
     name: 'Resume Crafter',
@@ -36,9 +69,9 @@ const projects = [
     ],
     tech: ['PHP', 'MySQL', 'JavaScript'],
     live: 'https://github.com/GhulammMustafaa/Resume-Crafter.git',
-    case:'/Resume-case',
+    case: '/Resume-case',
   },
-  {
+   {
     name: 'Creovate Marketing Agency',
     cover: CreovateCover,
     overview: 'Website developed for a digital marketing agency.',
@@ -52,9 +85,8 @@ const projects = [
     ],
     tech: ['HTML', 'CSS', 'JavaScript'],
     live: 'https://github.com/GhulammMustafaa/Creovate.git',
-    case:'/Creovate-case',
+    case: '/Creovate-case',
   },
-  
 ]
 
 export default function Projects() {
@@ -71,9 +103,9 @@ export default function Projects() {
           <div className="project-grid">
             {projects.map((p) => (
               <div className="project-card" key={p.name}>
-                <div className="project-thumb">
-  <img src={p.cover} alt={p.name} loading="lazy" />
-</div>
+                <div className="project-thumb project-mockup">
+                  <img src={p.cover} alt={p.name} loading="lazy" />
+                </div>
                 <div className="project-body">
                   <h3>{p.name}</h3>
                   <p>{p.overview}</p>
@@ -83,24 +115,24 @@ export default function Projects() {
                   <div className="chip-group">
                     {p.tech.map((t) => <Badge key={t}>{t}</Badge>)}
                   </div>
-                 <div className="project-actions">
-  <GlassButton
-    href={p.live}
-    size="small"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    Github
-  </GlassButton>
+                  <div className="project-actions">
+                    <GlassButton
+                      href={p.live}
+                      size="small"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Github
+                    </GlassButton>
 
- <GlassButton
-  href={p.case}
-  variant="ghost"
-  size="small"
->
-  View Case Study
-</GlassButton>
-</div>
+                    <GlassButton
+                      href={p.case}
+                      variant="ghost"
+                      size="small"
+                    >
+                      View Case Study
+                    </GlassButton>
+                  </div>
                 </div>
               </div>
             ))}

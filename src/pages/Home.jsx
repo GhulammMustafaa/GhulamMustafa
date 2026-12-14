@@ -12,7 +12,7 @@ export default function Home() {
             <b>Full Stack Front-end Developer</b> specializing in React, JavaScript, Node.js, PHP, and modern web technologies to build responsive, high-performance, and user-focused web applications.
           </p>
           <div className="hero-actions">
-            <GlassButton to="/projects">View Projects</GlassButton>
+            <GlassButton to="/projects">View my Work</GlassButton>
             <GlassButton to="/resume" variant="ghost">Download Resume</GlassButton>
             <GlassButton to="/contact" variant="ghost">Contact Me</GlassButton>
           </div>
@@ -134,98 +134,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section">
-        <div className="wrap">
-          <div className="section-head">
-            <div className="section-tag">Featured Projects</div>
-            <h2>Real work, shipped and deployed</h2>
-          </div>
-          <div className="project-grid">
-            <div className="project-card">
-              <div className="project-thumb">
-                <img
-                  src="/ionstack-cover.png" // Replace with your image path
-                  alt="IonStack Digital Project Cover"
-                  className="project-cover"
-                />
-              </div>
-
-              <div className="project-body">
-                <h3>IonStack Systems</h3>
-                <p>
-                  Professional agency website built with React, Vite and Tailwind CSS —
-                  responsive, component-driven and performance-optimized.
-                </p>
-
-                <div className="chip-group">
-                  <Badge>React</Badge>
-                  <Badge>Vite</Badge>
-                  <Badge>Tailwind</Badge>
-                </div>
-
-                <div className="project-actions">
-                  <GlassButton
-                    href="/ionstack-case"
-                    size="small"
-                  >
-                    View Case Study
-                  </GlassButton>
-                  <GlassButton href="https://github.com/GhulammMustafaa/ionStackDigital.git" variant="ghost" size="small">GitHub</GlassButton>
-
-
-                </div>
-              </div>
-            </div>
-            <div className="project-card">
-              <div className="project-thumb">
-                <img
-                  src="/resume-cover.jpeg" // Replace with your image path
-                  alt="Resume Crafter Project Cover"
-                  className="project-cover"
-                />
-              </div>
-              <div className="project-body">
-                <h3>Resume Crafter</h3>
-                <p>Dynamic resume builder with multi-step form, validation and PDF export. Selected for the final project exhibition.</p>
-                <div className="chip-group"><Badge>PHP</Badge><Badge>MySQL</Badge><Badge>JavaScript</Badge></div>
-                <div className="project-actions">
-                  <GlassButton
-                    href="/Resume-case"
-                    size="small"
-                  >
-                    View Case Study
-                  </GlassButton>
-                  <GlassButton href="https://github.com/GhulammMustafaa/Resume-Crafter.git" variant="ghost" size="small">GitHub</GlassButton>
-
-                </div>
-              </div>
-            </div>
-            <div className="project-card">
-              <div className="project-thumb">
-                <img
-                  src="/Creovate-cover.png" // Replace with your image path
-                  alt="Creovate Cover"
-                  className="project-cover"
-                />
-              </div>
-              <div className="project-body">
-                <h3>Creovate Marketing agency</h3>
-                <p>Website for a marketing agency with a responsive, modern layout, fast loading times and cross-device compatibility.</p>
-                <div className="chip-group"><Badge>React</Badge><Badge>Vite</Badge><Badge>Tailwind</Badge></div>
-                <div className="project-actions">
-                  <GlassButton
-                    href="/Creovate-case"
-                    size="small"
-                  >
-                    View Case Study
-                  </GlassButton>
-                  <GlassButton href="https://github.com/GhulammMustafaa/Creovate.git" variant="ghost" size="small">GitHub</GlassButton>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
       <section className="section">
         <div className="wrap">

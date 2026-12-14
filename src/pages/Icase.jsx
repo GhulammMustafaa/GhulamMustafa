@@ -178,7 +178,7 @@ export default function IonstackCaseStudy() {
       <section className="wrap page-hero">
         <div className="eyebrow">Case Study</div>
         <h1>
-          Ionstack Digital — Web Development Agency Website
+          Ionstack System — Corporate Software Company Website
         </h1>
         <p>
           A modern, responsive, conversion-focused website built to give a

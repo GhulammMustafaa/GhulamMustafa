@@ -13,6 +13,8 @@ import Resume from './pages/Resume.jsx'
 import IonstackCaseStudy from './pages/Icase.jsx'
 import ResumeCrafterCaseStudy from './pages/Rcase.jsx'
 import CreovateCaseStudy from './pages/Ccase.jsx'
+import KayanCaseStudy from './pages/Kcase.jsx'
+import WorldTradeCaseStudy from './pages/Wcase.jsx'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -71,7 +73,8 @@ export default function App() {
           <Route path="/ionstack-case" element={<IonstackCaseStudy />} />
           <Route path="/Resume-case" element={<ResumeCrafterCaseStudy />} />
           <Route path="/Creovate-case" element={<CreovateCaseStudy />} />
-          {/* <Route path="/Kayan-case" element={<KayanCaseStudy />} /> */}
+          <Route path="/Kayan-case" element={<KayanCaseStudy />} />
+          <Route path="/WorldTrade-case"element={<WorldTradeCaseStudy />} />
         </Routes>
       </main>
       <Footer />
