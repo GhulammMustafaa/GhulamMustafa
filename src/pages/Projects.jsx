@@ -54,6 +54,7 @@ const projects = [
     live: 'https://github.com/GhulammMustafaa/Creovate.git',
     case:'/Creovate-case',
   },
+  
 ]
 
 export default function Projects() {

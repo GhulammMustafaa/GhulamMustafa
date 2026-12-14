@@ -71,6 +71,7 @@ export default function App() {
           <Route path="/ionstack-case" element={<IonstackCaseStudy />} />
           <Route path="/Resume-case" element={<ResumeCrafterCaseStudy />} />
           <Route path="/Creovate-case" element={<CreovateCaseStudy />} />
+          {/* <Route path="/Kayan-case" element={<KayanCaseStudy />} /> */}
         </Routes>
       </main>
       <Footer />

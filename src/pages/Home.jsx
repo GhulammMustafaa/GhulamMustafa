@@ -7,9 +7,9 @@ export default function Home() {
       <div className="wrap hero">
         <div>
           <div className="eyebrow">Ghulam Mustafa</div>
-          <h1>Junior <em>Full-Stack</em><br />Developer</h1>
+          <h1><em>Full-Stack</em><br />Developer</h1>
           <p className="lead">
-           <b>Full Stack Front-end Developer</b> specializing in React, JavaScript, Node.js, PHP, and modern web technologies to build responsive, high-performance, and user-focused web applications.
+            <b>Full Stack Front-end Developer</b> specializing in React, JavaScript, Node.js, PHP, and modern web technologies to build responsive, high-performance, and user-focused web applications.
           </p>
           <div className="hero-actions">
             <GlassButton to="/projects">View Projects</GlassButton>
@@ -18,7 +18,7 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-visual">
-           <img src="/mustafa.png" alt="Ghulam Mustafa" className="hero-portrait" />
+          <img src="/mustafa.png" alt="Ghulam Mustafa" className="hero-portrait" />
         </div>
       </div>
 
@@ -26,7 +26,7 @@ export default function Home() {
         <div className="logo-row-label">Experience &amp; Learning</div>
         <div className="logo-strip">
           <Badge>Vconn Private Limited</Badge>
-          <Badge>IonStack Digital</Badge>
+          <Badge>IonStack Systems</Badge>
           <Badge>Aptech Learning Centre</Badge>
           <Badge>Cambridge International</Badge>
         </div>
@@ -41,7 +41,7 @@ export default function Home() {
           <div className="intro-grid">
             <div>
               <p>
-                I'm a <b>Junior Full-Stack Developer</b> with hands-on internship experience across
+                I'm a <b> Full-Stack Developer</b> with hands-on internship experience across
                 the stack — from building <b>responsive interfaces in React</b> to shipping{' '}
                 <b>ASP.NET MVC</b> applications backed by SQL Server.
               </p>
@@ -52,7 +52,7 @@ export default function Home() {
               </p>
             </div>
             <ul className="intro-list">
-              <li><span className="dot"></span> Internship experience at Vconn Private Limited &amp; IonStack Digital</li>
+              <li><span className="dot"></span> Internship experience at Vconn Private Limited </li>
               <li><span className="dot"></span> React development with Tailwind CSS &amp; Vite</li>
               <li><span className="dot"></span> ASP.NET MVC + Entity Framework backend development</li>
               <li><span className="dot"></span> Responsive, mobile-first development practices</li>
@@ -80,13 +80,13 @@ export default function Home() {
             <div className="bento-card">
               <h3><span className="idx">02</span> Backend</h3>
               <div className="chip-group">
-                <Badge>PHP</Badge><Badge>ASP.NET MVC</Badge><Badge>C#</Badge>
+                <Badge>PHP</Badge><Badge>ASP.NET MVC</Badge><Badge>C#</Badge><Badge>Laravel</Badge>
               </div>
             </div>
             <div className="bento-card">
               <h3><span className="idx">03</span> Database</h3>
               <div className="chip-group">
-                <Badge>MySQL</Badge><Badge>SQL Server</Badge>
+                <Badge>MySQL</Badge><Badge>SQL Server</Badge><Badge>PostgreSQL</Badge>
               </div>
             </div>
             <div className="bento-card">
@@ -119,7 +119,7 @@ export default function Home() {
               </div>
             </div>
             <div className="exp-card">
-              <h3>IonStack Digital</h3>
+              <h3>IonStack Systems</h3>
               <div className="exp-role">Web Developer</div>
               <p style={{ color: 'var(--text-dim)', fontSize: '14.5px' }}>
                 Built a responsive agency website with reusable React components, optimized
@@ -141,84 +141,84 @@ export default function Home() {
             <h2>Real work, shipped and deployed</h2>
           </div>
           <div className="project-grid">
-         <div className="project-card">
-  <div className="project-thumb">
-    <img
-      src="/ionstack-cover.png" // Replace with your image path
-      alt="IonStack Digital Project Cover"
-      className="project-cover"
-    />
-  </div>
-
-  <div className="project-body">
-    <h3>IonStack Digital</h3>
-    <p>
-      Professional agency website built with React, Vite and Tailwind CSS —
-      responsive, component-driven and performance-optimized.
-    </p>
-
-    <div className="chip-group">
-      <Badge>React</Badge>
-      <Badge>Vite</Badge>
-      <Badge>Tailwind</Badge>
-    </div>
-
-    <div className="project-actions">
-      <GlassButton
-       href="/ionstack-case"
-       size="small"
-     >
-       View Case Study
-     </GlassButton>
-     <GlassButton href="https://github.com/GhulammMustafaa/ionStackDigital.git" variant="ghost" size="small">GitHub</GlassButton>
-       
-    
-    </div>
-  </div>
-</div>
             <div className="project-card">
               <div className="project-thumb">
-    <img
-      src="/resume-cover.jpeg" // Replace with your image path
-      alt="Resume Crafter Project Cover"
-      className="project-cover"
-    />
-  </div>
+                <img
+                  src="/ionstack-cover.png" // Replace with your image path
+                  alt="IonStack Digital Project Cover"
+                  className="project-cover"
+                />
+              </div>
+
               <div className="project-body">
-                <h3>Resume Crafter</h3>
-                <p>Dynamic resume builder with multi-step form, validation and PDF export. Selected for the final project exhibition.</p>
-                <div className="chip-group"><Badge>PHP</Badge><Badge>MySQL</Badge><Badge>JavaScript</Badge></div>
+                <h3>IonStack Systems</h3>
+                <p>
+                  Professional agency website built with React, Vite and Tailwind CSS —
+                  responsive, component-driven and performance-optimized.
+                </p>
+
+                <div className="chip-group">
+                  <Badge>React</Badge>
+                  <Badge>Vite</Badge>
+                  <Badge>Tailwind</Badge>
+                </div>
+
                 <div className="project-actions">
-                    <GlassButton
-       href="/Resume-case"
-       size="small"
-     >
-       View Case Study
-     </GlassButton>
-                  <GlassButton href="https://github.com/GhulammMustafaa/Resume-Crafter.git" variant="ghost" size="small">GitHub</GlassButton>
-                  
+                  <GlassButton
+                    href="/ionstack-case"
+                    size="small"
+                  >
+                    View Case Study
+                  </GlassButton>
+                  <GlassButton href="https://github.com/GhulammMustafaa/ionStackDigital.git" variant="ghost" size="small">GitHub</GlassButton>
+
+
                 </div>
               </div>
             </div>
             <div className="project-card">
               <div className="project-thumb">
-    <img
-      src="/Creovate-cover.png" // Replace with your image path
-      alt="Creovate Cover"
-      className="project-cover"
-    />
-  </div>
+                <img
+                  src="/resume-cover.jpeg" // Replace with your image path
+                  alt="Resume Crafter Project Cover"
+                  className="project-cover"
+                />
+              </div>
               <div className="project-body">
-                <h3>Creovate Agency</h3>
+                <h3>Resume Crafter</h3>
+                <p>Dynamic resume builder with multi-step form, validation and PDF export. Selected for the final project exhibition.</p>
+                <div className="chip-group"><Badge>PHP</Badge><Badge>MySQL</Badge><Badge>JavaScript</Badge></div>
+                <div className="project-actions">
+                  <GlassButton
+                    href="/Resume-case"
+                    size="small"
+                  >
+                    View Case Study
+                  </GlassButton>
+                  <GlassButton href="https://github.com/GhulammMustafaa/Resume-Crafter.git" variant="ghost" size="small">GitHub</GlassButton>
+
+                </div>
+              </div>
+            </div>
+            <div className="project-card">
+              <div className="project-thumb">
+                <img
+                  src="/Creovate-cover.png" // Replace with your image path
+                  alt="Creovate Cover"
+                  className="project-cover"
+                />
+              </div>
+              <div className="project-body">
+                <h3>Creovate Marketing agency</h3>
                 <p>Website for a marketing agency with a responsive, modern layout, fast loading times and cross-device compatibility.</p>
                 <div className="chip-group"><Badge>React</Badge><Badge>Vite</Badge><Badge>Tailwind</Badge></div>
                 <div className="project-actions">
-                   <GlassButton
-       href="/Creovate-case"
-       size="small"
-     >
-       View Case Study
-     </GlassButton>
+                  <GlassButton
+                    href="/Creovate-case"
+                    size="small"
+                  >
+                    View Case Study
+                  </GlassButton>
                   <GlassButton href="https://github.com/GhulammMustafaa/Creovate.git" variant="ghost" size="small">GitHub</GlassButton>
                 </div>
               </div>
